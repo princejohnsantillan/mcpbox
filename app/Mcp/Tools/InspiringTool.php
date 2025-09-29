@@ -13,7 +13,7 @@ class InspiringTool extends Tool
     /**
      * The tool's name.
      */
-    protected string $name = 'get-inspiring-quote-tool';
+    protected string $name = 'get-inspiring-quote';
 
     /**
      * The tool's title.
@@ -24,7 +24,7 @@ class InspiringTool extends Tool
      * The tool's description.
      */
     protected string $description = <<<'MARKDOWN'
-        Generates a random inspirational quote for the day.
+        Generates a random inspirational quote for the day from a specific author.
     MARKDOWN;
 
     /**
@@ -45,7 +45,8 @@ class InspiringTool extends Tool
     public function schema(JsonSchema $schema): array
     {
         return [
-            //
+            'author' => $schema->string()
+                ->description('The author of the inspiring quote.'),
         ];
     }
 }

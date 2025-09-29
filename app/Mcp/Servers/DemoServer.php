@@ -40,7 +40,7 @@ class DemoServer extends Server
      * @var array<int, class-string<\Laravel\Mcp\Server\Resource>>
      */
     protected array $resources = [
-        InspiringResource::class,
+        //InspiringResource::class,
     ];
 
     /**
