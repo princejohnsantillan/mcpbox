@@ -2,6 +2,7 @@
 
 namespace App\Mcp\Servers;
 
+use App\Mcp\Resources\InspiringResource;
 use App\Mcp\Tools\InspiringTool;
 use Laravel\Mcp\Server;
 
@@ -10,7 +11,7 @@ class DemoServer extends Server
     /**
      * The MCP server's name.
      */
-    protected string $name = 'Demo Server';
+    protected string $name = 'This server provides tools and resources for inspiration';
 
     /**
      * The MCP server's version.
@@ -21,7 +22,7 @@ class DemoServer extends Server
      * The MCP server's instructions for the LLM.
      */
     protected string $instructions = <<<'MARKDOWN'
-        Instructions describing how to use the server and its features.
+        Provide random quotes that can inspire from great minds of the past and present.
     MARKDOWN;
 
     /**
@@ -39,7 +40,7 @@ class DemoServer extends Server
      * @var array<int, class-string<\Laravel\Mcp\Server\Resource>>
      */
     protected array $resources = [
-        //
+        InspiringResource::class,
     ];
 
     /**

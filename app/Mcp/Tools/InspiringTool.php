@@ -13,7 +13,7 @@ class InspiringTool extends Tool
     /**
      * The tool's name.
      */
-    protected string $name = 'get-inspiring quote';
+    protected string $name = 'get-inspiring-quote-tool';
 
     /**
      * The tool's title.
